@@ -1,0 +1,431 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">Growing Together</string>
+
+    <!-- Login Screen -->
+    <string name="login">Teken Aan</string>
+    <string name="email">E-pos</string>
+    <string name="password">Wagwoord</string>
+    <string name="show_password">Wys wagwoord</string>
+    <string name="hide_password">Versteek wagwoord</string>
+    <string name="or">OF</string>
+    <string name="dont_have_account">Het jy nie \'n rekening nie? Registreer</string>
+    <string name="forgot_password">Wagwoord Vergeet?</string>
+    <string name="please_enter_email_and_password">Vul asseblief e-pos en wagwoord in</string>
+    <string name="please_enter_email">Vul asseblief jou e-pos in</string>
+    <string name="please_enter_password">Vul asseblief jou wagwoord in</string>
+
+    <!-- Registration Screen -->
+    <string name="sign_up">Teken In</string>
+    <string name="username">Gebruikersnaam</string>
+    <string name="first_name">Voornaam</string>
+    <string name="last_name">Van</string>
+    <string name="confirm_password">Bevestig Wagwoord</string>
+    <string name="role">Rol</string>
+    <string name="weight">Gewig (kg)</string>
+    <string name="register">Registreer</string>
+    <string name="already_have_account">Het jy reeds \'n rekening? Teken aan</string>
+    <string name="role_mother">moeder</string>
+    <string name="role_father">vader</string>
+    <string name="role_family">familie</string>
+    <string name="please_enter_all_fields">Vul asseblief alle velde in.</string>
+    <string name="please_enter_username">Vul asseblief \'n gebruikersnaam in</string>
+    <string name="please_enter_firstname">Vul asseblief jou voornaam in</string>
+    <string name="please_enter_lastname">Vul asseblief jou van in</string>
+    <string name="invalid_email">Nie \'n geldige e-pos nie</string>
+    <string name="please_confirm_password">Bevestig asseblief jou wagwoord</string>
+    <string name="passwords_not_match">Wagwoorde stem nie ooreen nie</string>
+    <string name="please_select_role">Kies asseblief \'n rol</string>
+    <string name="username_taken">Gebruikersnaam Geneem</string>
+    <string name="email_taken">E-pos Geneem</string>
+
+    <!-- Dashboard Screen -->
+    <string name="welcome_back">Welkom terug, %1$s 👋</string>
+    <string name="dashboard_subtitle">Hier is jou dashboard. Verken jou swangerskap reis:</string>
+    <string name="pregnancy_updates">Swangerskap Opdaterings</string>
+    <string name="pregnancy_updates_desc">Volg jou weeklikse swangerskap reis.</string>
+    <string name="baby_growth_tracker">Baba Groei Volger</string>
+    <string name="baby_growth_desc">Monitor jou baba se ontwikkelingsmylpale.</string>
+    <string name="partner_updates">Maat Opdaterings</string>
+    <string name="partner_updates_desc">Ontdek opdaterings en wenke vir jou maat.</string>
+    <string name="track_your_weight">Volg Jou Gewig</string>
+    <string name="track_baby_weight">Volg Baba se Gewig</string>
+    <string name="loading_trimester_info">Laai trimester inligting…</string>
+    <string name="pregnancy_trimester_guide">Swangerskap Trimester Gids</string>
+    <string name="trimester_1">Trimester 1</string>
+    <string name="trimester_2">Trimester 2</string>
+    <string name="trimester_3">Trimester 3</string>
+    <string name="month_1">Maand 1</string>
+    <string name="month_2">Maand 2</string>
+    <string name="month_3">Maand 3</string>
+    <string name="month_4">Maand 4</string>
+    <string name="month_5">Maand 5</string>
+    <string name="month_6">Maand 6</string>
+    <string name="month_7">Maand 7</string>
+    <string name="month_8">Maand 8</string>
+    <string name="month_9">Maand 9</string>
+    <string name="weeks_range">Weke %1$d - %2$d</string>
+    <string name="daily_update">🌞 Daaglikse Opdatering</string>
+    <string name="fetching_daily_update">Haal vandag se opdatering…</string>
+    <string name="day_number">Dag %1$d</string>
+    <string name="current_weight_label">Huidige Gewig</string>
+    <string name="progress">Vordering</string>
+    <string name="weight_gained">Opgetel %1$s kg</string>
+    <string name="weight_lost">Verloor %1$s kg</string>
+    <string name="no_weight_change">Geen verandering</string>
+    <string name="track_progress">Volg jou vordering</string>
+    <string name="add_new_weight">Voeg Nuwe Gewig By</string>
+
+    <!-- Forgot Password Screen -->
+    <string name="forgot_password_title">Wagwoord Vergeet</string>
+    <string name="enter_username_or_email">Voer Gebruikersnaam of E-pos In</string>
+    <string name="please_enter_username_or_email">Vul asseblief jou gebruikersnaam of e-pos in.</string>
+    <string name="user_found">Gebruiker gevind! Voer asseblief jou nuwe wagwoord in.</string>
+    <string name="checking_user">Kontroleer gebruiker…</string>
+    <string name="next">Volgende</string>
+    <string name="new_password">Nuwe Wagwoord</string>
+    <string name="password_updated_success">Wagwoord suksesvol opgedateer!</string>
+    <string name="update_password">Werk Wagwoord By</string>
+    <string name="password_mismatch">Wagwoorde stem nie ooreen nie.</string>
+    <string name="password_min_length">Wagwoord moet ten minste 6 karakters wees.</string>
+
+    <!-- Theme Screen -->
+    <string name="themes_title">Temas</string>
+    <string name="theme_selected">Gekies</string>
+    <string name="theme_light">Lig</string>
+    <string name="theme_dark">Donker</string>
+    <string name="theme_mint">Munt</string>
+    <string name="theme_pink">Pienk</string>
+    <string name="theme_lavender">Laventel</string>
+    <string name="theme_sunrise">Sonop</string>
+    <string name="theme_coral">Koraal</string>
+
+    <!-- Weekly Updates Mom Screen -->
+    <string name="week_update_title">Week %1$d: %2$s</string>
+    <string name="overview">Oorsig 🍼</string>
+    <string name="no_overview">Geen oorsig beskikbaar nie.</string>
+    <string name="physical_changes">Fisiese Veranderinge 🌸</string>
+    <string name="no_physical_changes">Geen fisiese veranderinge aangeteken nie.</string>
+    <string name="tips_hints">Wenke &amp; Leidrade 💡</string>
+    <string name="no_tips">Geen wenke beskikbaar nie.</string>
+
+    <!-- Baby Screen -->
+    <string name="baby_overview">%1$s se Baba Oorsig</string>
+    <string name="no_baby_entry">Geen baba inskrywing gevind nie</string>
+    <string name="add_baby">Voeg Baba By</string>
+    <string name="baby_card_weeks">Week %1$d</string>
+    <string name="baby_card_days">%1$d dae</string>
+    <string name="no_size_comparison">Nog geen grootte vergelyking nie</string>
+    <string name="too_small_to_measure">Te klein om te meet</string>
+    <string name="too_light_to_weigh">Te lig om te weeg</string>
+    <string name="approx_size">Benaderde grootte: %1$s</string>
+    <string name="weight_label">Gewig: %1$s</string>
+    <string name="baby_weight_title">Gewig</string>
+    <string name="baby_length_title">Lengte</string>
+    <string name="through_pregnancy">%1$d%% deur swangerskap</string>
+    <string name="no_baby_added">Nog geen baba bygevoeg nie</string>
+    <string name="babys_baby">%1$s se baba 👶</string>
+
+    <!-- Fruit/Vegetable Comparisons -->
+    <string name="poppy_seed">Papawersaad</string>
+    <string name="sesame_seed">Sesamzaad</string>
+    <string name="blueberry">Bloubessie</string>
+    <string name="kidney_bean">Nierboon</string>
+    <string name="grape">Druif</string>
+    <string name="kumquat">Kumkwat</string>
+    <string name="fig">Vy</string>
+    <string name="lime">Lemmetjie</string>
+    <string name="pea_pod">Ertjiepeul</string>
+    <string name="lemon">Suurlemoen</string>
+    <string name="apple">Appel</string>
+    <string name="avocado">Avokado</string>
+    <string name="turnip">Raap</string>
+    <string name="bell_pepper">Soetrissie</string>
+    <string name="mango">Mango</string>
+    <string name="banana">Piesang</string>
+    <string name="carrot">Wortel</string>
+    <string name="spaghetti_squash">Spaghettiwaatlemoen</string>
+    <string name="grapefruit">Pomelo</string>
+    <string name="corn_cob">Mieliekop</string>
+    <string name="rutabaga">Koolraap</string>
+    <string name="scallion">Lensie</string>
+    <string name="cauliflower">Blomkool</string>
+    <string name="eggplant">Eiervrug</string>
+    <string name="butternut_squash">Boterneut</string>
+    <string name="cabbage">Kool</string>
+    <string name="coconut">Klapper</string>
+    <string name="jicama">Jicama</string>
+    <string name="pineapple">Pynappel</string>
+    <string name="cantaloupe">Spanspek</string>
+    <string name="honeydew">Heuningdou</string>
+    <string name="romaine_lettuce">Romaanse Blaarslaai</string>
+    <string name="swiss_chard">Switserse Snybiet</string>
+    <string name="leek">Prei</string>
+    <string name="mini_watermelon">Klein Waatlemoen</string>
+    <string name="pumpkin">Pampoen 🎃</string>
+    <string name="beyond_full_term">Verby Voltermyn</string>
+    <string name="full_grown_baby">Volgroeide baba!</string>
+
+    <!-- Diary Screen -->
+    <string name="add_new_entry">Voeg Nuwe Inskrywing By</string>
+    <string name="loading_entries">Laai inskrywings…</string>
+    <string name="diary_empty">Jou dagboek is leeg</string>
+    <string name="diary_empty_subtitle">Tik \'Voeg Nuwe Inskrywing By\' om jou reis te begin dokumenteer</string>
+    <string name="title_colon">Titel:</string>
+    <string name="content_colon">Inhoud:</string>
+    <string name="symptoms_colon">Simptome:</string>
+    <string name="mood_colon">Bui:</string>
+    <string name="date_colon">Datum:</string>
+    <string name="diary_title">%1$s se Dagboek</string>
+    <string name="add_entry">Voeg Inskrywing By</string>
+    <string name="no_entries">Nog geen dagboek inskrywings nie</string>
+    <string name="start_writing">Begin skryf oor jou swangerskap reis!</string>
+    <string name="edit">Wysig</string>
+    <string name="delete">Skrap</string>
+    <string name="save">Stoor</string>
+    <string name="cancel">Kanselleer</string>
+    <string name="diary_entry_title">Inskrywing Titel</string>
+    <string name="diary_entry_content">Skryf jou gedagtes hier…</string>
+    <string name="network_error">Netwerkfout. Gaan asseblief jou verbinding na.</string>
+    <string name="dismiss">Sluit</string>
+    <string name="view_diary_entry">Besigtig Dagboek Inskrywing</string>
+    <string name="add_diary_entry">Voeg Dagboek Inskrywing By</string>
+    <string name="edit_diary_entry">Wysig Dagboek Inskrywing</string>
+
+    <!-- Baby Weight Screen -->
+    <string name="baby_weight_screen_title">%1$s se Gewig Skerm</string>
+    <string name="baby_default_name">Baba</string>
+    <string name="weight_kg">%1$s kg</string>
+    <string name="baby_weight_month">Baba gewig vir die maand</string>
+    <string name="baby_weight_change">Baba Gewig Verandering</string>
+    <string name="current_entry">Huidige inskrywing: %1$s kg</string>
+    <string name="previous_entry">Vorige inskrywing: %1$s kg</string>
+    <string name="weight_difference">%1$s: %2$s</string>
+
+    <!-- Mom Weight Screen -->
+    <string name="mom_weight">Ma se Gewig</string>
+
+    <!-- Settings Screen -->
+    <string name="account_settings">%1$s se Rekening</string>
+    <string name="profile_settings">Profiel Instellings</string>
+    <string name="account_info">Rekening Inligting</string>
+    <string name="change_password">Verander Wagwoord</string>
+    <string name="invite_user">Nooi gebruiker</string>
+    <string name="app_preferences">App Voorkeure</string>
+    <string name="themes">Temas</string>
+    <string name="languages">Tale</string>
+    <string name="notifications">Kennisgewings</string>
+    <string name="help_support">Hulp &amp; Ondersteuning</string>
+    <string name="about">Oor</string>
+    <string name="privacy_policy">Privaatheidsbeleid</string>
+    <string name="terms_conditions">Terme &amp; Voorwaardes</string>
+    <string name="logout">Teken Uit</string>
+    <string name="baby_settings">Baba Instellings</string>
+    <string name="contact_support">Kontak ondersteuning</string>
+    <string name="faq">Algemene Vrae</string>
+
+    <!-- User Profile Screen -->
+    <string name="user_account">%1$s se Rekening</string>
+    <string name="edit_profile">Wysig Profiel</string>
+    <string name="update">Werk By</string>
+
+    <!-- Blog Screen -->
+    <string name="user_blogs">%1$s se Blogs</string>
+    <string name="add_blog">Voeg Blog By</string>
+    <string name="blog_title">Blog Titel</string>
+    <string name="blog_content">Skryf jou blog inhoud hier…</string>
+    <string name="comments">Kommentaar:</string>
+    <string name="likes">Hou Van</string>
+    <string name="no_blogs">Nog geen blogs nie</string>
+    <string name="blogs_posted">Blogs Geplaas</string>
+    <string name="add_a_blog">Voeg \'n Blog By</string>
+    <string name="your_blogs">Jou Blogs</string>
+    <string name="back_to_blogs">Terug na Blogs</string>
+    <string name="by_author">Deur: %1$s</string>
+    <string name="post">Plaas</string>
+    <string name="your_comment">Jou Kommentaar</string>
+    <string name="please_enter_comment">Voer asseblief \'n kommentaar in</string>
+    <string name="add_comment">Voeg Kommentaar By</string>
+    <string name="no_comments_yet">Nog geen kommentaar nie.</string>
+    <string name="close">Sluit</string>
+    <string name="create_blog_post">Skep \'n Blogplasing</string>
+    <string name="blog_message">Boodskap</string>
+    <string name="select_image">Kies Prent</string>
+    <string name="please_enter_blog_title">Voer asseblief blog titel in</string>
+    <string name="please_enter_blog_message">Voer asseblief blog boodskap in</string>
+    <string name="please_select_image">Kies asseblief \'n prent</string>
+    <string name="no_title">Geen Titel</string>
+    <string name="no_content">Geen Inhoud</string>
+    <string name="translate">Vertaal</string>
+    <string name="show_original">Wys Oorspronklike</string>
+    <string name="translating">Vertaal tans…</string>
+    <string name="translation_failed">Vertaling het misluk</string>
+    <string name="downloading_translation_model">Laai vertaalmodel af…</string>
+
+    <!-- Baby Screen -->
+    <string name="baby_info">Baba Inligting</string>
+    <string name="baby_name">Baba Naam</string>
+    <string name="due_date">Verwagte Datum</string>
+    <string name="baby_gender">Geslag</string>
+    <string name="update_baby_info">Werk Baba Inligting By</string>
+
+    <!-- Weekly Updates -->
+    <string name="week_title">Week %1$d: %2$s</string>
+    <string name="previous_week">⬅️ Vorige Week</string>
+    <string name="next_week">Volgende Week ➡️</string>
+    <string name="loading_update">Laai weeklikse opdatering…</string>
+    <string name="weekly_update_mom">Ma se Weeklikse Opdatering</string>
+    <string name="weekly_update_partner">Maat se Weeklikse Opdatering</string>
+    <string name="weekly_update_baby">Baba se Weeklikse Opdatering</string>
+
+    <!-- Calendar Screen -->
+    <string name="event_calendar">Gebeurtenis Kalender</string>
+    <string name="add_event">Voeg Gebeurtenis By</string>
+    <string name="event_title">Gebeurtenis Titel</string>
+    <string name="event_date">Gebeurtenis Datum</string>
+    <string name="event_time">Gebeurtenis Tyd</string>
+    <string name="pregnancy_calendar">%1$s Swangerskap Kalender</string>
+    <string name="previous_month">Vorige maand</string>
+    <string name="next_month">Volgende maand</string>
+    <string name="create_event_on_date">Skep Gebeurtenis op %1$s</string>
+    <string name="events_on_date">Gebeurtenisse op %1$s:</string>
+    <string name="no_events_today">Geen gebeurtenisse vir vandag nie.</string>
+
+    <!-- Contraction Tracker -->
+    <string name="contraction_tracker">Sametrekking Volger</string>
+    <string name="start_contraction">Begin Sametrekking</string>
+    <string name="stop_contraction">Stop Sametrekking</string>
+    <string name="duration">Duur</string>
+    <string name="frequency">Frekwensie</string>
+    <string name="no_active_session">Geen aktiewe sessie</string>
+    <string name="active_session">Aktiewe Sessie: %1$s</string>
+    <string name="start_session">Begin Sessie</string>
+    <string name="end_session">Beëindig Sessie</string>
+    <string name="end_contraction">Beëindig Sametrekking</string>
+    <string name="total_contractions">Totale Sametrekkings: %1$d</string>
+    <string name="last_contraction">Laaste Sametrekking</string>
+    <string name="start">Begin</string>
+    <string name="end">Einde</string>
+    <string name="duration_seconds">Duur: %1$ds</string>
+    <string name="session_statistics">Sessie Statistieke</string>
+    <string name="contraction_item_title">Sametrekking</string>
+
+    <!-- Kick Counter -->
+    <string name="kick_counter">Skop Teller</string>
+    <string name="count_kick">Tel Skop</string>
+    <string name="reset">Herstel</string>
+    <string name="total_kicks">Totale Skoppe</string>
+    <string name="todays_kicks">Vandag se Skoppe</string>
+    <string name="add_kick">Voeg Skop By</string>
+    <string name="only_mothers_kick_access">Slegs moeders kan toegang tot die Skop Teller funksie kry.</string>
+
+    <!-- Weight Tracker -->
+    <string name="weight_tracker">Gewig Volger</string>
+    <string name="baby_weight">Baba se Gewig</string>
+    <string name="add_weight">Voeg Gewig By</string>
+    <string name="current_weight">Huidige Gewig</string>
+
+    <!-- Name Generator -->
+    <string name="name_generator">Naam Generator</string>
+    <string name="generate_name">Genereer Naam</string>
+    <string name="boy_names">Seun Name</string>
+    <string name="girl_names">Dogter Name</string>
+    <string name="unisex_names">Unisex Name</string>
+
+    <!-- Username Prompt -->
+    <string name="choose_username">Kies Gebruikersnaam</string>
+    <string name="welcome_choose_username">Welkom! Kies asseblief \'n gebruikersnaam vir jou rekening.</string>
+    <string name="signed_in_as">Aangemeld as: %1$s</string>
+    <string name="username_requirements">Gebruikersnaam moet ten minste 3 karakters wees en slegs letters, nommers en onderstrepe bevat</string>
+    <string name="continue_text">Gaan Voort</string>
+
+    <!-- Language Selection -->
+    <string name="select_language">Kies jou voorkeur taal</string>
+    <string name="language_info_title">Taal Instellings</string>
+    <string name="language_info_desc">Jou taal sal onmiddellik regdeur die app toegepas word.</string>
+
+    <!-- Common -->
+    <string name="loading">Laai…</string>
+    <string name="error">Fout</string>
+    <string name="success">Sukses</string>
+    <string name="ok">OK</string>
+    <string name="yes">Ja</string>
+    <string name="no">Nee</string>
+    <string name="confirm">Bevestig</string>
+    <string name="search">Soek</string>
+    <string name="filter">Filter</string>
+    <string name="sort">Sorteer</string>
+
+    <!-- Navigation -->
+    <string name="dashboard">Dashboard</string>
+    <string name="diary">Dagboek</string>
+    <string name="blog">Blog</string>
+    <string name="calendar">Kalender</string>
+    <string name="settings">Instellings</string>
+    <string name="profile">Profiel</string>
+
+    <!-- Chatbot Screen -->
+    <string name="chatbot">Kletskamer</string>
+    <string name="support_assistant">Ondersteunings Assistent</string>
+    <string name="typing">Tik tans…</string>
+    <string name="online">Aanlyn</string>
+    <string name="clear_chat">Maak Klets Skoon</string>
+    <string name="type_your_question">Tik jou vraag…</string>
+    <string name="send">Stuur</string>
+    <string name="preparing_support">Berei ondersteuning voor…</string>
+
+    <!-- Biometric Screen -->
+    <string name="authenticating">Verifieer tans…</string>
+    <string name="login_with_fingerprint">Teken Aan met Vingerafdruk</string>
+    <string name="authenticate_fingerprint_desc">Verifieer met jou vingerafdruk of toestel geloofsbrief</string>
+    <string name="biometric_authentication">Biometriese Verifikasie</string>
+    <string name="biometrics_on">Biometrie: AAN</string>
+    <string name="biometrics_off">Biometrie: AF</string>
+
+    <!-- Invite User Screen -->
+    <string name="link_account_question">Wil jy \'n rekening skakel?</string>
+    <string name="invite_a_user">Nooi \'n Gebruiker</string>
+    <string name="share_code_with_partner">Deel hierdie kode met jou maat:</string>
+    <string name="enter_invite_code">Voer Uitnodigingskode In</string>
+    <string name="accept">Aanvaar</string>
+    <string name="please_enter_valid_code">Voer asseblief \'n geldige kode in.</string>
+    <string name="receiver_email">Ontvanger E-pos</string>
+    <string name="invite_sent_successfully">Uitnodiging suksesvol gestuur.</string>
+    <string name="please_fill_all_fields">Vul asseblief alle velde in.</string>
+
+    <!-- Additional Common Strings -->
+    <string name="back">Terug</string>
+    <string name="message">Boodskap</string>
+
+    <!-- Navigation Menu Items -->
+    <string name="menu">Kieslys</string>
+    <string name="home">Tuis</string>
+    <string name="baby">Baba</string>
+    <string name="blogs">Blogs</string>
+    <string name="kicks">Skoppies</string>
+    <string name="contractions">Kontraksies</string>
+    <string name="name_generator_menu">Naam Generator</string>
+    <string name="account">Rekening</string>
+
+    <!-- Offline Translation -->
+    <string name="download_translation_models">Laai Vertalingsmodelle Af</string>
+    <string name="download_for_offline">Laai Af vir Vanlyn Gebruik</string>
+    <string name="models_downloaded">Alle modelle afgelaai!</string>
+    <string name="models_available">Vertaling beskikbaar vanlyn</string>
+    <string name="download_models_desc">Laai vertalingsmodelle af om vertalings vanlyn te gebruik. Vereis WiFi-verbinding (~120MB totaal).</string>
+    <string name="delete_models">Verwyder Vertalingsmodelle</string>
+    <string name="delete_models_desc">Maak spasie vry deur afgelaaide vertalingsmodelle te verwyder.</string>
+
+    <!-- Offline Mode Status -->
+    <string name="offline_mode">Vanlyn Modus</string>
+    <string name="online_mode">Aanlyn</string>
+    <string name="offline_status">Vanlyn - Kyk na kas data</string>
+    <string name="online_status">Aanlyn - Data sinkroniseer</string>
+    <string name="sync_status">Sinkronisasie Status</string>
+    <string name="data_cached">Data is gekas vir vanlyn gebruik</string>
+    <string name="syncing">Sinkroniseer…</string>
+
+    <!-- New Strings -->
+    <string name="showing_original_english">Wys oorspronklike Engels.</string>
+</resources>

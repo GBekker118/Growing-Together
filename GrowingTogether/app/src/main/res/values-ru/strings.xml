@@ -1,0 +1,431 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">Growing Together</string>
+
+    <!-- Login Screen -->
+    <string name="login">Войти</string>
+    <string name="email">Электронная почта</string>
+    <string name="password">Пароль</string>
+    <string name="show_password">Показать пароль</string>
+    <string name="hide_password">Скрыть пароль</string>
+    <string name="or">ИЛИ</string>
+    <string name="dont_have_account">Нет аккаунта? Зарегистрироваться</string>
+    <string name="forgot_password">Забыли пароль?</string>
+    <string name="please_enter_email_and_password">Пожалуйста, введите email и пароль</string>
+    <string name="please_enter_email">Пожалуйста, введите ваш email</string>
+    <string name="please_enter_password">Пожалуйста, введите ваш пароль</string>
+
+    <!-- Registration Screen -->
+    <string name="sign_up">Регистрация</string>
+    <string name="username">Имя пользователя</string>
+    <string name="first_name">Имя</string>
+    <string name="last_name">Фамилия</string>
+    <string name="confirm_password">Подтвердите пароль</string>
+    <string name="role">Роль</string>
+    <string name="weight">Вес (кг)</string>
+    <string name="register">Зарегистрироваться</string>
+    <string name="already_have_account">Уже есть аккаунт? Войти</string>
+    <string name="role_mother">мать</string>
+    <string name="role_father">отец</string>
+    <string name="role_family">семья</string>
+    <string name="please_enter_all_fields">Пожалуйста, заполните все поля.</string>
+    <string name="please_enter_username">Пожалуйста, введите имя пользователя</string>
+    <string name="please_enter_firstname">Пожалуйста, введите ваше имя</string>
+    <string name="please_enter_lastname">Пожалуйста, введите вашу фамилию</string>
+    <string name="invalid_email">Неверный email</string>
+    <string name="please_confirm_password">Пожалуйста, подтвердите ваш пароль</string>
+    <string name="passwords_not_match">Пароли не совпадают</string>
+    <string name="please_select_role">Пожалуйста, выберите роль</string>
+    <string name="username_taken">Имя пользователя занято</string>
+    <string name="email_taken">Email занят</string>
+
+    <!-- Dashboard Screen -->
+    <string name="welcome_back">С возвращением, %1$s 👋</string>
+    <string name="dashboard_subtitle">Вот ваша панель управления. Исследуйте свое путешествие беременности:</string>
+    <string name="pregnancy_updates">Обновления беременности</string>
+    <string name="pregnancy_updates_desc">Отслеживайте свое еженедельное путешествие беременности.</string>
+    <string name="baby_growth_tracker">Трекер роста ребенка</string>
+    <string name="baby_growth_desc">Следите за этапами развития вашего ребенка.</string>
+    <string name="partner_updates">Обновления для партнера</string>
+    <string name="partner_updates_desc">Узнайте обновления и советы для вашего партнера.</string>
+    <string name="track_your_weight">Отслеживайте свой вес</string>
+    <string name="track_baby_weight">Отслеживайте вес ребенка</string>
+    <string name="loading_trimester_info">Загрузка информации о триместре…</string>
+    <string name="pregnancy_trimester_guide">Руководство по триместрам беременности</string>
+    <string name="trimester_1">Триместр 1</string>
+    <string name="trimester_2">Триместр 2</string>
+    <string name="trimester_3">Триместр 3</string>
+    <string name="month_1">Месяц 1</string>
+    <string name="month_2">Месяц 2</string>
+    <string name="month_3">Месяц 3</string>
+    <string name="month_4">Месяц 4</string>
+    <string name="month_5">Месяц 5</string>
+    <string name="month_6">Месяц 6</string>
+    <string name="month_7">Месяц 7</string>
+    <string name="month_8">Месяц 8</string>
+    <string name="month_9">Месяц 9</string>
+    <string name="weeks_range">Недели %1$d - %2$d</string>
+    <string name="daily_update">🌞 Ежедневное обновление</string>
+    <string name="fetching_daily_update">Получение сегодняшнего обновления…</string>
+    <string name="day_number">День %1$d</string>
+    <string name="current_weight_label">Текущий вес</string>
+    <string name="progress">Прогресс</string>
+    <string name="weight_gained">Набрано %1$s кг</string>
+    <string name="weight_lost">Потеряно %1$s кг</string>
+    <string name="no_weight_change">Без изменений</string>
+    <string name="track_progress">Отслеживайте свой прогресс</string>
+    <string name="add_new_weight">Добавить новый вес</string>
+
+    <!-- Forgot Password Screen -->
+    <string name="forgot_password_title">Забыли пароль</string>
+    <string name="enter_username_or_email">Введите имя пользователя или Email</string>
+    <string name="please_enter_username_or_email">Пожалуйста, введите ваше имя пользователя или email.</string>
+    <string name="user_found">Пользователь найден! Пожалуйста, введите новый пароль.</string>
+    <string name="checking_user">Проверка пользователя…</string>
+    <string name="next">Далее</string>
+    <string name="new_password">Новый пароль</string>
+    <string name="password_updated_success">Пароль успешно обновлен!</string>
+    <string name="update_password">Обновить пароль</string>
+    <string name="password_mismatch">Пароли не совпадают.</string>
+    <string name="password_min_length">Пароль должен содержать не менее 6 символов.</string>
+
+    <!-- Theme Screen -->
+    <string name="themes_title">Темы</string>
+    <string name="theme_selected">Выбрано</string>
+    <string name="theme_light">Светлая</string>
+    <string name="theme_dark">Темная</string>
+    <string name="theme_mint">Мятная</string>
+    <string name="theme_pink">Розовая</string>
+    <string name="theme_lavender">Лавандовая</string>
+    <string name="theme_sunrise">Рассвет</string>
+    <string name="theme_coral">Коралловая</string>
+
+    <!-- Weekly Updates Mom Screen -->
+    <string name="week_update_title">Неделя %1$d: %2$s</string>
+    <string name="overview">Обзор 🍼</string>
+    <string name="no_overview">Обзор недоступен.</string>
+    <string name="physical_changes">Физические изменения 🌸</string>
+    <string name="no_physical_changes">Физических изменений не отмечено.</string>
+    <string name="tips_hints">Советы и подсказки 💡</string>
+    <string name="no_tips">Советы недоступны.</string>
+
+    <!-- Baby Screen -->
+    <string name="baby_overview">Обзор ребенка %1$s</string>
+    <string name="no_baby_entry">Запись о ребенке не найдена</string>
+    <string name="add_baby">Добавить ребенка</string>
+    <string name="baby_card_weeks">Неделя %1$d</string>
+    <string name="baby_card_days">%1$d дней</string>
+    <string name="no_size_comparison">Пока нет сравнения размеров</string>
+    <string name="too_small_to_measure">Слишком маленький для измерения</string>
+    <string name="too_light_to_weigh">Слишком легкий для взвешивания</string>
+    <string name="approx_size">Примерный размер: %1$s</string>
+    <string name="weight_label">Вес: %1$s</string>
+    <string name="baby_weight_title">Вес</string>
+    <string name="baby_length_title">Длина</string>
+    <string name="through_pregnancy">%1$d%% срока беременности</string>
+    <string name="no_baby_added">Ребёнок ещё не добавлен</string>
+    <string name="babys_baby">Ребёнок %1$s 👶</string>
+
+    <!-- Fruit/Vegetable Comparisons -->
+    <string name="poppy_seed">Зерно мака</string>
+    <string name="sesame_seed">Семя кунжута</string>
+    <string name="blueberry">Черника</string>
+    <string name="kidney_bean">Красная фасоль</string>
+    <string name="grape">Виноград</string>
+    <string name="kumquat">Кумкват</string>
+    <string name="fig">Инжир</string>
+    <string name="lime">Лайм</string>
+    <string name="pea_pod">Стручок гороха</string>
+    <string name="lemon">Лимон</string>
+    <string name="apple">Яблоко</string>
+    <string name="avocado">Авокадо</string>
+    <string name="turnip">Репа</string>
+    <string name="bell_pepper">Сладкий перец</string>
+    <string name="mango">Манго</string>
+    <string name="banana">Банан</string>
+    <string name="carrot">Морковь</string>
+    <string name="spaghetti_squash">Спагетти-тыква</string>
+    <string name="grapefruit">Грейпфрут</string>
+    <string name="corn_cob">Кукурузный початок</string>
+    <string name="rutabaga">Брюква</string>
+    <string name="scallion">Зелёный лук</string>
+    <string name="cauliflower">Цветная капуста</string>
+    <string name="eggplant">Баклажан</string>
+    <string name="butternut_squash">Тыква баттернат</string>
+    <string name="cabbage">Капуста</string>
+    <string name="coconut">Кокос</string>
+    <string name="jicama">Джикама</string>
+    <string name="pineapple">Ананас</string>
+    <string name="cantaloupe">Дыня канталупа</string>
+    <string name="honeydew">Дыня медовая</string>
+    <string name="romaine_lettuce">Лист салата ромэн</string>
+    <string name="swiss_chard">Швейцарский мангольд</string>
+    <string name="leek">Лук-порей</string>
+    <string name="mini_watermelon">Мини-арбуз</string>
+    <string name="pumpkin">Тыква 🎃</string>
+    <string name="beyond_full_term">После срока</string>
+    <string name="full_grown_baby">Полностью развитый ребёнок!</string>
+
+    <!-- Diary Screen -->
+    <string name="add_new_entry">Добавить новую запись</string>
+    <string name="loading_entries">Загрузка записей…</string>
+    <string name="diary_empty">Ваш дневник пуст</string>
+    <string name="diary_empty_subtitle">Нажмите \'Добавить новую запись\', чтобы начать документировать свое путешествие</string>
+    <string name="title_colon">Название:</string>
+    <string name="content_colon">Содержание:</string>
+    <string name="symptoms_colon">Симптомы:</string>
+    <string name="mood_colon">Настроение:</string>
+    <string name="date_colon">Дата:</string>
+    <string name="diary_title">Дневник %1$s</string>
+    <string name="add_entry">Добавить запись</string>
+    <string name="no_entries">Пока нет записей в дневнике</string>
+    <string name="start_writing">Начните писать о своем путешествии беременности!</string>
+    <string name="edit">Редактировать</string>
+    <string name="delete">Удалить</string>
+    <string name="save">Сохранить</string>
+    <string name="cancel">Отмена</string>
+    <string name="diary_entry_title">Название записи</string>
+    <string name="diary_entry_content">Напишите свои мысли здесь…</string>
+    <string name="network_error">Ошибка сети. Пожалуйста, проверьте ваше соединение.</string>
+    <string name="dismiss">Закрыть</string>
+    <string name="view_diary_entry">Просмотр записи дневника</string>
+    <string name="add_diary_entry">Добавить запись в дневник</string>
+    <string name="edit_diary_entry">Редактировать запись дневника</string>
+
+    <!-- Baby Weight Screen -->
+    <string name="baby_weight_screen_title">Экран веса %1$s</string>
+    <string name="baby_default_name">Ребенок</string>
+    <string name="weight_kg">%1$s кг</string>
+    <string name="baby_weight_month">Вес ребенка за месяц</string>
+    <string name="baby_weight_change">Изменение веса ребенка</string>
+    <string name="current_entry">Текущая запись: %1$s кг</string>
+    <string name="previous_entry">Предыдущая запись: %1$s кг</string>
+    <string name="weight_difference">%1$s: %2$s</string>
+
+    <!-- Mom Weight Screen -->
+    <string name="mom_weight">Вес мамы</string>
+
+    <!-- Settings Screen -->
+    <string name="account_settings">Аккаунт %1$s</string>
+    <string name="profile_settings">Настройки профиля</string>
+    <string name="account_info">Информация об аккаунте</string>
+    <string name="change_password">Изменить пароль</string>
+    <string name="invite_user">Пригласить пользователя</string>
+    <string name="app_preferences">Настройки приложения</string>
+    <string name="themes">Темы</string>
+    <string name="languages">Языки</string>
+    <string name="notifications">Уведомления</string>
+    <string name="help_support">Помощь и поддержка</string>
+    <string name="about">О приложении</string>
+    <string name="privacy_policy">Политика конфиденциальности</string>
+    <string name="terms_conditions">Условия использования</string>
+    <string name="logout">Выйти</string>
+    <string name="baby_settings">Настройки ребенка</string>
+    <string name="contact_support">Связаться с поддержкой</string>
+    <string name="faq">Часто задаваемые вопросы</string>
+
+    <!-- User Profile Screen -->
+    <string name="user_account">Аккаунт %1$s</string>
+    <string name="edit_profile">Редактировать профиль</string>
+    <string name="update">Обновить</string>
+
+    <!-- Blog Screen -->
+    <string name="user_blogs">Блоги %1$s</string>
+    <string name="add_blog">Добавить блог</string>
+    <string name="blog_title">Название блога</string>
+    <string name="blog_content">Напишите содержание вашего блога здесь…</string>
+    <string name="comments">Комментарии:</string>
+    <string name="likes">Нравится</string>
+    <string name="no_blogs">Пока нет блогов</string>
+    <string name="blogs_posted">Опубликованные блоги</string>
+    <string name="add_a_blog">Добавить блог</string>
+    <string name="your_blogs">Ваши блоги</string>
+    <string name="back_to_blogs">Назад к блогам</string>
+    <string name="by_author">Автор: %1$s</string>
+    <string name="post">Опубликовать</string>
+    <string name="your_comment">Ваш комментарий</string>
+    <string name="please_enter_comment">Пожалуйста, введите комментарий</string>
+    <string name="add_comment">Добавить комментарий</string>
+    <string name="no_comments_yet">Пока нет комментариев.</string>
+    <string name="close">Закрыть</string>
+    <string name="create_blog_post">Создать запись в блоге</string>
+    <string name="blog_message">Сообщение</string>
+    <string name="select_image">Выбрать изображение</string>
+    <string name="please_enter_blog_title">Пожалуйста, введите название блога</string>
+    <string name="please_enter_blog_message">Пожалуйста, введите сообщение блога</string>
+    <string name="please_select_image">Пожалуйста, выберите изображение</string>
+    <string name="no_title">Без названия</string>
+    <string name="no_content">Без содержания</string>
+    <string name="translate">Перевести</string>
+    <string name="show_original">Показать оригинал</string>
+    <string name="translating">Перевод…</string>
+    <string name="translation_failed">Перевод не удался</string>
+    <string name="downloading_translation_model">Загрузка модели перевода…</string>
+
+    <!-- Baby Screen -->
+    <string name="baby_info">Информация о ребенке</string>
+    <string name="baby_name">Имя ребенка</string>
+    <string name="due_date">Дата рождения</string>
+    <string name="baby_gender">Пол</string>
+    <string name="update_baby_info">Обновить информацию о ребенке</string>
+
+    <!-- Weekly Updates -->
+    <string name="week_title">Неделя %1$d: %2$s</string>
+    <string name="previous_week">⬅️ Предыдущая неделя</string>
+    <string name="next_week">Следующая неделя ➡️</string>
+    <string name="loading_update">Загрузка еженедельного обновления…</string>
+    <string name="weekly_update_mom">Еженедельное обновление мамы</string>
+    <string name="weekly_update_partner">Еженедельное обновление партнера</string>
+    <string name="weekly_update_baby">Еженедельное обновление ребенка</string>
+
+    <!-- Calendar Screen -->
+    <string name="event_calendar">Календарь событий</string>
+    <string name="add_event">Добавить событие</string>
+    <string name="event_title">Название события</string>
+    <string name="event_date">Дата события</string>
+    <string name="event_time">Время события</string>
+    <string name="pregnancy_calendar">Календарь беременности %1$s</string>
+    <string name="previous_month">Предыдущий месяц</string>
+    <string name="next_month">Следующий месяц</string>
+    <string name="create_event_on_date">Создать событие на %1$s</string>
+    <string name="events_on_date">События %1$s:</string>
+    <string name="no_events_today">Нет событий на сегодня.</string>
+
+    <!-- Contraction Tracker -->
+    <string name="contraction_tracker">Трекер схваток</string>
+    <string name="start_contraction">Начать схватку</string>
+    <string name="stop_contraction">Остановить схватку</string>
+    <string name="duration">Продолжительность</string>
+    <string name="frequency">Частота</string>
+    <string name="no_active_session">Нет активной сессии</string>
+    <string name="active_session">Активная сессия: %1$s</string>
+    <string name="start_session">Начать сессию</string>
+    <string name="end_session">Завершить сессию</string>
+    <string name="end_contraction">Завершить схватку</string>
+    <string name="total_contractions">Всего схваток: %1$d</string>
+    <string name="last_contraction">Последняя схватка</string>
+    <string name="start">Начало</string>
+    <string name="end">Конец</string>
+    <string name="duration_seconds">Продолжительность: %1$dс</string>
+    <string name="session_statistics">Статистика сессии</string>
+    <string name="contraction_item_title">Схватка</string>
+
+    <!-- Kick Counter -->
+    <string name="kick_counter">Счетчик толчков</string>
+    <string name="count_kick">Считать толчок</string>
+    <string name="reset">Сбросить</string>
+    <string name="total_kicks">Всего толчков</string>
+    <string name="todays_kicks">Сегодняшние толчки</string>
+    <string name="add_kick">Добавить толчок</string>
+    <string name="only_mothers_kick_access">Только матери могут получить доступ к функции Счетчик толчков.</string>
+
+    <!-- Weight Tracker -->
+    <string name="weight_tracker">Трекер веса</string>
+    <string name="baby_weight">Вес ребенка</string>
+    <string name="add_weight">Добавить вес</string>
+    <string name="current_weight">Текущий вес</string>
+
+    <!-- Name Generator -->
+    <string name="name_generator">Генератор имен</string>
+    <string name="generate_name">Сгенерировать имя</string>
+    <string name="boy_names">Имена для мальчиков</string>
+    <string name="girl_names">Имена для девочек</string>
+    <string name="unisex_names">Унисекс имена</string>
+
+    <!-- Username Prompt -->
+    <string name="choose_username">Выберите имя пользователя</string>
+    <string name="welcome_choose_username">Добро пожаловать! Пожалуйста, выберите имя пользователя для вашего аккаунта.</string>
+    <string name="signed_in_as">Вошли как: %1$s</string>
+    <string name="username_requirements">Имя пользователя должно содержать не менее 3 символов и содержать только буквы, цифры и подчеркивания</string>
+    <string name="continue_text">Продолжить</string>
+
+    <!-- Language Selection -->
+    <string name="select_language">Выберите предпочитаемый язык</string>
+    <string name="language_info_title">Настройки языка</string>
+    <string name="language_info_desc">Ваш язык будет немедленно применен во всем приложении.</string>
+
+    <!-- Common -->
+    <string name="loading">Загрузка…</string>
+    <string name="error">Ошибка</string>
+    <string name="success">Успешно</string>
+    <string name="ok">ОК</string>
+    <string name="yes">Да</string>
+    <string name="no">Нет</string>
+    <string name="confirm">Подтвердить</string>
+    <string name="search">Поиск</string>
+    <string name="filter">Фильтр</string>
+    <string name="sort">Сортировать</string>
+
+    <!-- Navigation -->
+    <string name="dashboard">Панель управления</string>
+    <string name="diary">Дневник</string>
+    <string name="blog">Блог</string>
+    <string name="calendar">Календарь</string>
+    <string name="settings">Настройки</string>
+    <string name="profile">Профиль</string>
+
+    <!-- Chatbot Screen -->
+    <string name="chatbot">Чат-бот</string>
+    <string name="support_assistant">Помощник поддержки</string>
+    <string name="typing">Печатает…</string>
+    <string name="online">В сети</string>
+    <string name="clear_chat">Очистить чат</string>
+    <string name="type_your_question">Введите ваш вопрос…</string>
+    <string name="send">Отправить</string>
+    <string name="preparing_support">Подготовка поддержки…</string>
+
+    <!-- Biometric Screen -->
+    <string name="authenticating">Аутентификация…</string>
+    <string name="login_with_fingerprint">Вход с отпечатком пальца</string>
+    <string name="authenticate_fingerprint_desc">Аутентификация с помощью отпечатка пальца или учетных данных устройства</string>
+    <string name="biometric_authentication">Биометрическая аутентификация</string>
+    <string name="biometrics_on">Биометрия: ВКЛ</string>
+    <string name="biometrics_off">Биометрия: ВЫКЛ</string>
+
+    <!-- Invite User Screen -->
+    <string name="link_account_question">Хотите связать аккаунт?</string>
+    <string name="invite_a_user">Пригласить пользователя</string>
+    <string name="share_code_with_partner">Поделитесь этим кодом с вашим партнером:</string>
+    <string name="enter_invite_code">Введите код приглашения</string>
+    <string name="accept">Принять</string>
+    <string name="please_enter_valid_code">Пожалуйста, введите действительный код.</string>
+    <string name="receiver_email">Email получателя</string>
+    <string name="invite_sent_successfully">Приглашение успешно отправлено.</string>
+    <string name="please_fill_all_fields">Пожалуйста, заполните все поля.</string>
+
+    <!-- Additional Common Strings -->
+    <string name="back">Назад</string>
+    <string name="message">Сообщение</string>
+
+    <!-- Navigation Menu Items -->
+    <string name="menu">Меню</string>
+    <string name="home">Главная</string>
+    <string name="baby">Ребенок</string>
+    <string name="blogs">Блоги</string>
+    <string name="kicks">Толчки</string>
+    <string name="contractions">Схватки</string>
+    <string name="name_generator_menu">Генератор имен</string>
+    <string name="account">Аккаунт</string>
+
+    <!-- Offline Translation -->
+    <string name="download_translation_models">Скачать модели перевода</string>
+    <string name="download_for_offline">Скачать для работы офлайн</string>
+    <string name="models_downloaded">Все модели скачаны!</string>
+    <string name="models_available">Перевод доступен офлайн</string>
+    <string name="download_models_desc">Загрузите модели перевода для использования переводов офлайн. Требуется WiFi-соединение (~120МБ всего).</string>
+    <string name="delete_models">Удалить модели перевода</string>
+    <string name="delete_models_desc">Освободите место, удалив загруженные модели перевода.</string>
+
+    <!-- Offline Mode Status -->
+    <string name="offline_mode">Офлайн режим</string>
+    <string name="online_mode">Онлайн</string>
+    <string name="offline_status">Офлайн - Просмотр кэшированных данных</string>
+    <string name="online_status">Онлайн - Синхронизация данных</string>
+    <string name="sync_status">Статус синхронизации</string>
+    <string name="data_cached">Данные кэшированы для работы офлайн</string>
+    <string name="syncing">Синхронизация…</string>
+
+    <!-- Showing Original English String -->
+    <string name="showing_original_english">Показан оригинальный английский текст.</string>
+</resources>

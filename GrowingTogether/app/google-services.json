@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "212193220653",
+    "firebase_url": "https://growingtogether-ae7e2-default-rtdb.firebaseio.com",
+    "project_id": "growingtogether-ae7e2",
+    "storage_bucket": "growingtogether-ae7e2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:212193220653:android:b8878b04c49f7c0785c0a4",
+        "android_client_info": {
+          "package_name": "com.example.growingtogether"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "212193220653-qg5odmg20cvmstnfs8n9t0b6jpbf5mkq.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.growingtogether",
+            "certificate_hash": "73f819dae1e2b37223d9be3290bebd081c5839f2"
+          }
+        },
+        {
+          "client_id": "212193220653-om0tqhpi1lcp7iufll71hltb1dm5t157.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDHv21HdWtRRYfvJGcooxlFOj70Fz27K5s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "212193220653-om0tqhpi1lcp7iufll71hltb1dm5t157.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

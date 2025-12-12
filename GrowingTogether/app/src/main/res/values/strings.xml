@@ -1,0 +1,431 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">Growing Together</string>
+
+    <!-- Login Screen -->
+    <string name="login">Login</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="show_password">Show password</string>
+    <string name="hide_password">Hide password</string>
+    <string name="or">OR</string>
+    <string name="dont_have_account">Don\'t have an account? Register</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="please_enter_email_and_password">Please enter email and password</string>
+    <string name="please_enter_email">Please enter your email</string>
+    <string name="please_enter_password">Please enter your password</string>
+
+    <!-- Registration Screen -->
+    <string name="sign_up">Sign Up</string>
+    <string name="username">Username</string>
+    <string name="first_name">First Name</string>
+    <string name="last_name">Last Name</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="role">Role</string>
+    <string name="weight">Weight (kg)</string>
+    <string name="register">Register</string>
+    <string name="already_have_account">Already have an account? Login</string>
+    <string name="role_mother">mother</string>
+    <string name="role_father">father</string>
+    <string name="role_family">family</string>
+    <string name="please_enter_all_fields">Please enter all fields.</string>
+    <string name="please_enter_username">Please enter a username</string>
+    <string name="please_enter_firstname">Please enter your firstname</string>
+    <string name="please_enter_lastname">Please enter your lastname</string>
+    <string name="invalid_email">Not a valid email</string>
+    <string name="please_confirm_password">Please confirm your password</string>
+    <string name="passwords_not_match">Passwords do not match</string>
+    <string name="please_select_role">Please select a role</string>
+    <string name="username_taken">Username Taken</string>
+    <string name="email_taken">Email Taken</string>
+
+    <!-- Dashboard Screen -->
+    <string name="welcome_back">Welcome back, %1$s 👋</string>
+    <string name="dashboard_subtitle">Here\'s your dashboard. Explore your pregnancy journey:</string>
+    <string name="pregnancy_updates">Pregnancy Updates</string>
+    <string name="pregnancy_updates_desc">Track your weekly pregnancy journey.</string>
+    <string name="baby_growth_tracker">Baby Growth Tracker</string>
+    <string name="baby_growth_desc">Monitor your baby\'s development milestones.</string>
+    <string name="partner_updates">Partner Updates</string>
+    <string name="partner_updates_desc">Discover updates and tips for your partner.</string>
+    <string name="track_your_weight">Track Your Weight</string>
+    <string name="track_baby_weight">Track Baby\'s Weight</string>
+    <string name="loading_trimester_info">Loading trimester information…</string>
+    <string name="pregnancy_trimester_guide">Pregnancy Trimester Guide</string>
+    <string name="trimester_1">Trimester 1</string>
+    <string name="trimester_2">Trimester 2</string>
+    <string name="trimester_3">Trimester 3</string>
+    <string name="month_1">Month 1</string>
+    <string name="month_2">Month 2</string>
+    <string name="month_3">Month 3</string>
+    <string name="month_4">Month 4</string>
+    <string name="month_5">Month 5</string>
+    <string name="month_6">Month 6</string>
+    <string name="month_7">Month 7</string>
+    <string name="month_8">Month 8</string>
+    <string name="month_9">Month 9</string>
+    <string name="weeks_range">Weeks %1$d - %2$d</string>
+    <string name="daily_update">🌞 Daily Update</string>
+    <string name="fetching_daily_update">Fetching today\'s update…</string>
+    <string name="day_number">Day %1$d</string>
+    <string name="current_weight_label">Current Weight</string>
+    <string name="progress">Progress</string>
+    <string name="weight_gained">Gained %1$s kg</string>
+    <string name="weight_lost">Lost %1$s kg</string>
+    <string name="no_weight_change">No change</string>
+    <string name="track_progress">Track your progress</string>
+    <string name="add_new_weight">Add New Weight</string>
+
+    <!-- Forgot Password Screen -->
+    <string name="forgot_password_title">Forgot Password</string>
+    <string name="enter_username_or_email">Enter Username or Email</string>
+    <string name="please_enter_username_or_email">Please enter your username or email.</string>
+    <string name="user_found">User found! Please enter your new password.</string>
+    <string name="checking_user">Checking user…</string>
+    <string name="next">Next</string>
+    <string name="new_password">New Password</string>
+    <string name="password_updated_success">Password updated successfully!</string>
+    <string name="update_password">Update Password</string>
+    <string name="password_mismatch">Passwords do not match.</string>
+    <string name="password_min_length">Password must be at least 6 characters.</string>
+
+    <!-- Theme Screen -->
+    <string name="themes_title">Themes</string>
+    <string name="theme_selected">Selected</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_mint">Mint</string>
+    <string name="theme_pink">Pink</string>
+    <string name="theme_lavender">Lavender</string>
+    <string name="theme_sunrise">Sunrise</string>
+    <string name="theme_coral">Coral</string>
+
+    <!-- Weekly Updates Mom Screen -->
+    <string name="week_update_title">Week %1$d: %2$s</string>
+    <string name="overview">Overview 🍼</string>
+    <string name="no_overview">No overview available.</string>
+    <string name="physical_changes">Physical Changes 🌸</string>
+    <string name="no_physical_changes">No physical changes noted.</string>
+    <string name="tips_hints">Tips &amp; Hints 💡</string>
+    <string name="no_tips">No tips available.</string>
+
+    <!-- Baby Screen -->
+    <string name="baby_overview">%1$s\'s Baby Overview</string>
+    <string name="no_baby_entry">No baby entry found</string>
+    <string name="add_baby">Add Baby</string>
+    <string name="baby_card_weeks">Week %1$d</string>
+    <string name="baby_card_days">%1$d days</string>
+    <string name="no_size_comparison">No size comparison yet</string>
+    <string name="too_small_to_measure">Too small to measure</string>
+    <string name="too_light_to_weigh">Too light to weigh</string>
+    <string name="approx_size">Approx. size: %1$s</string>
+    <string name="weight_label">Weight: %1$s</string>
+    <string name="baby_weight_title">Weight</string>
+    <string name="baby_length_title">Length</string>
+    <string name="through_pregnancy">%1$d%% through pregnancy</string>
+    <string name="no_baby_added">No baby added yet</string>
+    <string name="babys_baby">%1$s\'s baby 👶</string>
+
+    <!-- Fruit/Vegetable Comparisons -->
+    <string name="poppy_seed">Poppy Seed</string>
+    <string name="sesame_seed">Sesame Seed</string>
+    <string name="blueberry">Blueberry</string>
+    <string name="kidney_bean">Kidney Bean</string>
+    <string name="grape">Grape</string>
+    <string name="kumquat">Kumquat</string>
+    <string name="fig">Fig</string>
+    <string name="lime">Lime</string>
+    <string name="pea_pod">Pea Pod</string>
+    <string name="lemon">Lemon</string>
+    <string name="apple">Apple</string>
+    <string name="avocado">Avocado</string>
+    <string name="turnip">Turnip</string>
+    <string name="bell_pepper">Bell Pepper</string>
+    <string name="mango">Mango</string>
+    <string name="banana">Banana</string>
+    <string name="carrot">Carrot</string>
+    <string name="spaghetti_squash">Spaghetti Squash</string>
+    <string name="grapefruit">Grapefruit</string>
+    <string name="corn_cob">Corn Cob</string>
+    <string name="rutabaga">Rutabaga</string>
+    <string name="scallion">Scallion</string>
+    <string name="cauliflower">Cauliflower</string>
+    <string name="eggplant">Eggplant</string>
+    <string name="butternut_squash">Butternut Squash</string>
+    <string name="cabbage">Cabbage</string>
+    <string name="coconut">Coconut</string>
+    <string name="jicama">Jicama</string>
+    <string name="pineapple">Pineapple</string>
+    <string name="cantaloupe">Cantaloupe</string>
+    <string name="honeydew">Honeydew</string>
+    <string name="romaine_lettuce">Romaine Lettuce</string>
+    <string name="swiss_chard">Swiss Chard</string>
+    <string name="leek">Leek</string>
+    <string name="mini_watermelon">Mini Watermelon</string>
+    <string name="pumpkin">Pumpkin 🎃</string>
+    <string name="beyond_full_term">Beyond Full Term</string>
+    <string name="full_grown_baby">Full grown baby!</string>
+
+    <!-- Diary Screen -->
+    <string name="add_new_entry">Add New Entry</string>
+    <string name="loading_entries">Loading entries…</string>
+    <string name="diary_empty">Your diary is empty</string>
+    <string name="diary_empty_subtitle">Tap \'Add New Entry\' to start documenting your journey</string>
+    <string name="title_colon">Title:</string>
+    <string name="content_colon">Content:</string>
+    <string name="symptoms_colon">Symptoms:</string>
+    <string name="mood_colon">Mood:</string>
+    <string name="date_colon">Date:</string>
+    <string name="diary_title">%1$s\'s Diary</string>
+    <string name="add_entry">Add Entry</string>
+    <string name="no_entries">No diary entries yet</string>
+    <string name="start_writing">Start writing about your pregnancy journey!</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="diary_entry_title">Entry Title</string>
+    <string name="diary_entry_content">Write your thoughts here…</string>
+    <string name="network_error">Network error. Please check your connection.</string>
+    <string name="dismiss">Dismiss</string>
+    <string name="view_diary_entry">View Diary Entry</string>
+    <string name="add_diary_entry">Add Diary Entry</string>
+    <string name="edit_diary_entry">Edit Diary Entry</string>
+
+    <!-- Baby Weight Screen -->
+    <string name="baby_weight_screen_title">%1$s\'s Weight Screen</string>
+    <string name="baby_default_name">Baby</string>
+    <string name="weight_kg">%1$s kg</string>
+    <string name="baby_weight_month">Baby weight for the month</string>
+    <string name="baby_weight_change">Baby Weight Change</string>
+    <string name="current_entry">Current entry: %1$s kg</string>
+    <string name="previous_entry">Previous entry: %1$s kg</string>
+    <string name="weight_difference">%1$s: %2$s</string>
+
+    <!-- Mom Weight Screen -->
+    <string name="mom_weight">Mom\'s Weight</string>
+
+    <!-- Settings Screen -->
+    <string name="account_settings">%1$s\'s Account</string>
+    <string name="profile_settings">Profile Settings</string>
+    <string name="account_info">Account Information</string>
+    <string name="change_password">Change Password</string>
+    <string name="invite_user">Invite user</string>
+    <string name="app_preferences">App Preferences</string>
+    <string name="themes">Themes</string>
+    <string name="languages">Languages</string>
+    <string name="notifications">Notifications</string>
+    <string name="help_support">Help &amp; Support</string>
+    <string name="about">About</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="terms_conditions">Terms &amp; Conditions</string>
+    <string name="logout">Logout</string>
+    <string name="baby_settings">Baby Settings</string>
+    <string name="contact_support">Contact support</string>
+    <string name="faq">FAQ</string>
+
+    <!-- User Profile Screen -->
+    <string name="user_account">%1$s\'s Account</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="update">Update</string>
+
+    <!-- Blog Screen -->
+    <string name="user_blogs">%1$s\'s Blogs</string>
+    <string name="add_blog">Add Blog</string>
+    <string name="blog_title">Blog Title</string>
+    <string name="blog_content">Write your blog content here…</string>
+    <string name="comments">Comments:</string>
+    <string name="likes">Likes</string>
+    <string name="no_blogs">No blogs yet</string>
+    <string name="blogs_posted">Blogs Posted</string>
+    <string name="add_a_blog">Add a Blog</string>
+    <string name="your_blogs">Your Blogs</string>
+    <string name="back_to_blogs">Back to Blogs</string>
+    <string name="by_author">By: %1$s</string>
+    <string name="post">Post</string>
+    <string name="your_comment">Your Comment</string>
+    <string name="please_enter_comment">Please enter a comment</string>
+    <string name="add_comment">Add Comment</string>
+    <string name="no_comments_yet">No comments yet.</string>
+    <string name="close">Close</string>
+    <string name="create_blog_post">Create a Blog Post</string>
+    <string name="blog_message">Message</string>
+    <string name="select_image">Select Image</string>
+    <string name="please_enter_blog_title">Please enter blog title</string>
+    <string name="please_enter_blog_message">Please enter blog message</string>
+    <string name="please_select_image">Please select an image</string>
+    <string name="no_title">No Title</string>
+    <string name="no_content">No Content</string>
+    <string name="translate">Translate</string>
+    <string name="show_original">Show Original</string>
+    <string name="translating">Translating…</string>
+    <string name="translation_failed">Translation failed</string>
+    <string name="downloading_translation_model">Downloading translation model…</string>
+
+    <!-- Baby Screen -->
+    <string name="baby_info">Baby Information</string>
+    <string name="baby_name">Baby Name</string>
+    <string name="due_date">Due Date</string>
+    <string name="baby_gender">Gender</string>
+    <string name="update_baby_info">Update Baby Details</string>
+
+    <!-- Weekly Updates -->
+    <string name="week_title">Week %1$d: %2$s</string>
+    <string name="previous_week">⬅️ Previous Week</string>
+    <string name="next_week">Next Week ➡️</string>
+    <string name="loading_update">Loading weekly update…</string>
+    <string name="weekly_update_mom">Mom\'s Weekly Update</string>
+    <string name="weekly_update_partner">Partner\'s Weekly Update</string>
+    <string name="weekly_update_baby">Baby\'s Weekly Update</string>
+
+    <!-- Calendar Screen -->
+    <string name="event_calendar">Event Calendar</string>
+    <string name="add_event">Add Event</string>
+    <string name="event_title">Event Title</string>
+    <string name="event_date">Event Date</string>
+    <string name="event_time">Event Time</string>
+    <string name="pregnancy_calendar">%1$s Pregnancy Calendar</string>
+    <string name="previous_month">Previous month</string>
+    <string name="next_month">Next month</string>
+    <string name="create_event_on_date">Create Event on %1$s</string>
+    <string name="events_on_date">Events on %1$s:</string>
+    <string name="no_events_today">No events for today.</string>
+
+    <!-- Contraction Tracker -->
+    <string name="contraction_tracker">Contraction Tracker</string>
+    <string name="start_contraction">Start Contraction</string>
+    <string name="stop_contraction">Stop Contraction</string>
+    <string name="duration">Duration</string>
+    <string name="frequency">Frequency</string>
+    <string name="no_active_session">No active session</string>
+    <string name="active_session">Active Session: %1$s</string>
+    <string name="start_session">Start Session</string>
+    <string name="end_session">End Session</string>
+    <string name="end_contraction">End Contraction</string>
+    <string name="total_contractions">Total Contractions: %1$d</string>
+    <string name="last_contraction">Last Contraction</string>
+    <string name="start">Start</string>
+    <string name="end">End</string>
+    <string name="duration_seconds">Duration: %1$ds</string>
+    <string name="session_statistics">Session Statistics</string>
+    <string name="contraction_item_title">Contraction</string>
+
+    <!-- Kick Counter -->
+    <string name="kick_counter">Kick Counter</string>
+    <string name="count_kick">Count Kick</string>
+    <string name="reset">Reset</string>
+    <string name="total_kicks">Total Kicks</string>
+    <string name="todays_kicks">Today\'s Kicks</string>
+    <string name="add_kick">Add Kick</string>
+    <string name="only_mothers_kick_access">Only mothers can access the Kick Counter feature.</string>
+
+    <!-- Weight Tracker -->
+    <string name="weight_tracker">Weight Tracker</string>
+    <string name="baby_weight">Baby\'s Weight</string>
+    <string name="add_weight">Add Weight</string>
+    <string name="current_weight">Current Weight</string>
+
+    <!-- Name Generator -->
+    <string name="name_generator">Name Generator</string>
+    <string name="generate_name">Generate Name</string>
+    <string name="boy_names">Boy Names</string>
+    <string name="girl_names">Girl Names</string>
+    <string name="unisex_names">Unisex Names</string>
+
+    <!-- Username Prompt -->
+    <string name="choose_username">Choose Username</string>
+    <string name="welcome_choose_username">Welcome! Please choose a username for your account.</string>
+    <string name="signed_in_as">Signed in as: %1$s</string>
+    <string name="username_requirements">Username must be at least 3 characters and contain only letters, numbers, and underscores</string>
+    <string name="continue_text">Continue</string>
+
+    <!-- Language Selection -->
+    <string name="select_language">Select your preferred language</string>
+    <string name="language_info_title">Language Settings</string>
+    <string name="language_info_desc">Your language will be applied immediately throughout the app.</string>
+
+    <!-- Common -->
+    <string name="loading">Loading…</string>
+    <string name="error">Error</string>
+    <string name="success">Success</string>
+    <string name="ok">OK</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="confirm">Confirm</string>
+    <string name="search">Search</string>
+    <string name="filter">Filter</string>
+    <string name="sort">Sort</string>
+
+    <!-- Navigation -->
+    <string name="dashboard">Dashboard</string>
+    <string name="diary">Diary</string>
+    <string name="blog">Blog</string>
+    <string name="calendar">Calendar</string>
+    <string name="settings">Settings</string>
+    <string name="profile">Profile</string>
+
+    <!-- Chatbot Screen -->
+    <string name="chatbot">Chatbot</string>
+    <string name="support_assistant">Support Assistant</string>
+    <string name="typing">Typing…</string>
+    <string name="online">Online</string>
+    <string name="clear_chat">Clear Chat</string>
+    <string name="type_your_question">Type your question…</string>
+    <string name="send">Send</string>
+    <string name="preparing_support">Preparing support…</string>
+
+    <!-- Biometric Screen -->
+    <string name="authenticating">Authenticating…</string>
+    <string name="login_with_fingerprint">Login with Fingerprint</string>
+    <string name="authenticate_fingerprint_desc">Authenticate using your fingerprint or device credential</string>
+    <string name="biometric_authentication">Biometric Authentication</string>
+    <string name="biometrics_on">Biometrics: ON</string>
+    <string name="biometrics_off">Biometrics: OFF</string>
+
+    <!-- Invite User Screen -->
+    <string name="link_account_question">Would you like to link an account?</string>
+    <string name="invite_a_user">Invite a User</string>
+    <string name="share_code_with_partner">Share this code with your partner:</string>
+    <string name="enter_invite_code">Enter Invite Code</string>
+    <string name="accept">Accept</string>
+    <string name="please_enter_valid_code">Please enter a valid code.</string>
+    <string name="receiver_email">Receiver Email</string>
+    <string name="invite_sent_successfully">Invite sent successfully.</string>
+    <string name="please_fill_all_fields">Please fill in all fields.</string>
+
+    <!-- Additional Common Strings -->
+    <string name="back">Back</string>
+    <string name="message">Message</string>
+
+    <!-- Navigation Menu Items -->
+    <string name="menu">Menu</string>
+    <string name="home">Home</string>
+    <string name="baby">Baby</string>
+    <string name="blogs">Blogs</string>
+    <string name="kicks">Kicks</string>
+    <string name="contractions">Contractions</string>
+    <string name="name_generator_menu">Name Generator</string>
+    <string name="account">Account</string>
+
+    <!-- Offline Translation -->
+    <string name="download_translation_models">Download Translation Models</string>
+    <string name="download_for_offline">Download for Offline Use</string>
+    <string name="models_downloaded">All models downloaded!</string>
+    <string name="models_available">Translation available offline</string>
+    <string name="download_models_desc">Download translation models to use translations offline. Requires WiFi connection (~120MB total).</string>
+    <string name="delete_models">Delete Translation Models</string>
+    <string name="delete_models_desc">Free up space by deleting downloaded translation models.</string>
+
+    <!-- Offline Mode Status -->
+    <string name="offline_mode">Offline Mode</string>
+    <string name="online_mode">Online</string>
+    <string name="offline_status">Offline - Viewing cached data</string>
+    <string name="online_status">Online - Data syncing</string>
+    <string name="sync_status">Sync Status</string>
+    <string name="data_cached">Data is cached for offline use</string>
+    <string name="syncing">Syncing…</string>
+
+    <!-- Showing Original English -->
+    <string name="showing_original_english">Showing original English.</string>
+</resources>
